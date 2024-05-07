@@ -6,6 +6,8 @@ Welcome to the `POP-TOOLS` wiki!
 
 # Contents of the wiki
 
-* [0. Preparation for POP‐TOOLS](https://github.com/qlu-lab/POP-TOOLS/wiki/0.-Preparation-for-POP%E2%80%90TOOLS): Installation, required modules, and input data format for `POP-TOOLS`.
-* [1. POP‐GWAS](https://github.com/qlu-lab/POP-TOOLS/wiki/1.-POP%E2%80%90GWAS): How to perform valid and powerful ML-assisted GWAS for quantitative and binary phenotypes using POP-GWAS.
-* [FAQ](https://github.com/qlu-lab/POP-TOOLS/wiki/FAQ): Frequently asked questions related to `POP-TOOLS`.
+[0. Preparation for POP‐TOOLS](https://github.com/qlu-lab/POP-TOOLS/wiki/0.-Preparation-for-POP%E2%80%90TOOLS): Installation, required modules, and input data format for `POP-TOOLS`.
+
+[1. POP‐GWAS](https://github.com/qlu-lab/POP-TOOLS/wiki/1.-POP%E2%80%90GWAS): How to perform valid and powerful ML-assisted GWAS for quantitative and binary phenotypes using POP-GWAS.
+
+[FAQ](https://github.com/qlu-lab/POP-TOOLS/wiki/FAQ): Frequently asked questions related to `POP-TOOLS`.
