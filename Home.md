@@ -8,8 +8,8 @@ Welcome to the `POP-TOOLS` wiki!
 
 [0. Preparation for POP‐TOOLS](https://github.com/qlu-lab/POP-TOOLS/wiki/0.-Preparation-for-POP%E2%80%90TOOLS): Installation, required modules, and input data format for `POP-TOOLS`.
 
-[1. POP‐GWAS](https://github.com/qlu-lab/POP-TOOLS/wiki/1.-POP%E2%80%90GWAS): Valid and powerful ML-assisted GWAS for quantitative and binary phenotypes using POP-GWAS.
+[1. POP‐GWAS](https://github.com/qlu-lab/POP-TOOLS/wiki/1.-POP%E2%80%90GWAS): Valid and powerful ML-assisted GWAS for quantitative and binary phenotypes using `POP-GWAS`.
 
-[2. POP‐GWAS for Rare‐Variant Association Studies](https://github.com/qlu-lab/POP-TOOLS/wiki/2.-POP%E2%80%90GWAS-for-Rare%E2%80%90Variant-Association-Studies): Valid and powerful ML-assisted Rare‐Variant Association Studies for quantitative and binary phenotypes using POP-GWAS.
+[2. POP‐GWAS for Rare‐Variant Association Studies](https://github.com/qlu-lab/POP-TOOLS/wiki/2.-POP%E2%80%90GWAS-for-Rare%E2%80%90Variant-Association-Studies): Valid and powerful ML-assisted Rare‐Variant Association Studies for quantitative and binary phenotypes using `POP-RARE`.
 
 [FAQ](https://github.com/qlu-lab/POP-TOOLS/wiki/FAQ): Frequently asked questions related to `POP-TOOLS`.
